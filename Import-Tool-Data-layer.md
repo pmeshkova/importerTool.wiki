@@ -2,7 +2,7 @@
 
 ## Database structure
 
-All tables in the database schema are based on the xml element structure described in the xsd schemas. For each basic element there is database table associated to it (archive, archivedel, folder, register, document, document object etc.). Each table contains primary key, which is an unique auto-generated id. Dependencies between different tables are based on the primary key. For example: Arkive_del table contains parent_id colum; Parent_id colum contains id of the parent object. 
+All tables in the database schema are based on the xml element structure described in the xsd schemas. For each basic element there is database table associated to it (archive, archivedel, folder, register, dokumentbeskrivelse, document object etc.). Each table contains primary key, which is an unique auto-generated id. Dependencies between different tables are based on the primary key. For example: Arkive_del table contains parent_id colum; Parent_id colum contains id of the parent object. 
 
 The following tables registering, mappe, document_objekt and document contain additional column parent_type. This additional column shows the type of the parent. This is necessary because different elements can contain an element from the same type. For example: Archive del, Registering and Mappe element can contains an element from type Mappe.
 
