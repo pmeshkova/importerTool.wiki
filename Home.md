@@ -19,3 +19,13 @@ Where the arg1 is full path to the xml file.
 
 For more detail information please see the workflow diagram bellow:
 ![](https://github.com/pmeshkova/documents/blob/master/Capture.PNG)
+
+### Basic steps
+1.	Add archive meta data
+2.	Add associated with archive archive del information 
+3.	Add associated with archive del information (folder and register)
+4.	Add associated with map folder information (subfolder or register)
+5.	Add associated register information (document)
+6.	Add document 
+
+For more detail information please see the diagram bellow:
