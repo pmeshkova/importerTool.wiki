@@ -28,6 +28,6 @@ Database schema can be found at dbSchema directory in the project.
 
 ## Installation instructions
 * Open  pgAdmin.
-*Press open file button.
-*Select database schema file.
-*Press execute button or f5.
+* Press open file button.
+* Select database schema file.
+* Press execute button or f5.
