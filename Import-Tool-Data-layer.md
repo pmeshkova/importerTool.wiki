@@ -9,6 +9,7 @@ The following tables registering, mappe, document_objekt and document contain ad
 Store functions are used for all database operation. In concrete case to inters all extracted meta data into database. There are no any sql statements into java code. Full description of all store functions can be found bellow.
 
 ### Schema name: arkivstruktur
+Database schema can be found at dbSchema directory in the project. 
 
 ### Tables: 
 > arkiv, arkivdel, arkivskaper, dokumentbeskrivelse, dokumentobjekt, elektronisksignatur, gradering, kassasjon,
@@ -24,3 +25,10 @@ Store functions are used for all database operation. In concrete case to inters 
 > insert_dokument_objekt
 > insert_dokumentbeskrivelse
 > insert_arkivskaper
+
+## Installation instructions
+### First option
+* Open  pgAdmin.
+*Press open file button.
+*Select database schema file.
+*Press execute button or f5.
