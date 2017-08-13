@@ -2,11 +2,11 @@
 
 ## Database structure
 
-All tables in database schema are based on xml element structure described in xsd schemas. For each basic element, there is database table associate with it (archive, archivedel, folder, register, document, document object etc.). Each table contains primary key, which is unique autogenerate id. Dependencies between different tables are based on the primary key. For example: Arkive_del table contains parent_id colum. Parent_id colum contains id of the parent object. 
+All tables in the database schema are based on the xml element structure described in the xsd schemas. For each basic element there is database table associated to it (archive, archivedel, folder, register, document, document object etc.). Each table contains primary key, which is an unique auto-generated id. Dependencies between different tables are based on the primary key. For example: Arkive_del table contains parent_id colum; Parent_id colum contains id of the parent object. 
 
-The following tables registering, mappe, document_objekt and document contain additional column parent_type. This additional column show the type of the parent. This is necessary because different elements can contain an element from the same type. For example: Archive del, Registering and Mappe element can contains an element from type Mappe.
+The following tables registering, mappe, document_objekt and document contain additional column parent_type. This additional column shows the type of the parent. This is necessary because different elements can contain an element from the same type. For example: Archive del, Registering and Mappe element can contains an element from type Mappe.
 
-Store functions are used for all database operation. In concrete case to inters all extracted meta data into database. There are no any sql statements into java code. Full description of all store functions can be found bellow.
+Store functions are used for all database operation. In this specific case to insert the extracted meta data into the database. There are no sql statements into the java code. Full description of all store functions can be found bellow.
 
 ### Schema name: arkivstruktur
 Database schema can be found at dbSchema directory in the project. 
