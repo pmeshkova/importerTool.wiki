@@ -27,7 +27,6 @@ Database schema can be found at dbSchema directory in the project.
 > insert_arkivskaper
 
 ## Installation instructions
-### First option
 * Open  pgAdmin.
 *Press open file button.
 *Select database schema file.
