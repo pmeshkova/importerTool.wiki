@@ -29,3 +29,4 @@ For more detail information please see the workflow diagram bellow:
 6.	Add document 
 
 For more detail information please see the diagram bellow:
+![](https://github.com/pmeshkova/documents/blob/master/Capture2.PNG)
