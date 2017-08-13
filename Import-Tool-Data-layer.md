@@ -16,15 +16,15 @@ Database schema can be found at dbSchema directory in the project.
 >  konvertering, kryssreferanse, mappe, merknad, registrering, skjerming, sletting, utfoertkassasjon
 
 ### Store functions:
-> insert_arkiv
-> insert_arkiv_with_parent_id
-> insert_arkivdel
-> insert_mappe
-> insert_base_registrering
-> insert_registrering
-> insert_dokument_objekt
-> insert_dokumentbeskrivelse
-> insert_arkivskaper
++  insert_arkiv
++  insert_arkiv_with_parent_id
++  insert_arkivdel
++  insert_mappe
++  insert_base_registrering
++  insert_registrering
++  insert_dokument_objekt
++  insert_dokumentbeskrivelse
++  insert_arkivskaper
 
 ## Installation instructions
 * Open  pgAdmin.
