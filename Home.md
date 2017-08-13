@@ -18,3 +18,4 @@ Where the arg1 is full path to the xml file.
 3.	Record the all extracted information into database. 
 
 For more detail information please see the workflow diagram bellow:
+![](https://github.com/pmeshkova/documents/blob/master/Capture.PNG)
