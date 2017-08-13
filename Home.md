@@ -1,0 +1,20 @@
+# Importer tool
+
+Introduction:
+
+The main purpose of the tool is to parse provided xml file and record the all extracted information into database
+# Java application
+
+Import tool is java base application. It is executable jar file. To start it in the command line is needed to execute the following command:
+
+java -jar ImporterTool-0.0.1-SNAPSHOT-shaded.jar arg1
+
+Where the arg1 is full path to the xml file. 
+
+### Basic steps
+
+1.	Get xml from the specific directory.
+2.	Parse provided xml file into java objects. The java objects are auto generated during the maven generate source phase. All generated java object are based on provided xsd schemas.
+3.	Record the all extracted information into database. 
+
+For more detail information please see the workflow diagram bellow:
